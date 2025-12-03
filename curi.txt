@@ -1,0 +1,310 @@
+Great — here is a **structured, practical, 3-month cybersecurity learning roadmap** with **weekly goals, daily habits, hands-on projects**, and a progressive difficulty curve.
+This plan assumes you’re using **Ubuntu** as your primary environment.
+
+---
+
+# 🚀 **3-Month Cybersecurity Learning Roadmap (With Projects)**
+
+**Goal:** Build strong Linux skills, learn Python for security, understand networking, practice ethical hacking fundamentals, and complete real security projects.
+
+---
+
+# ⭐ Month 1 — **Linux, Bash, Networking, and Python Foundations**
+
+## **Week 1: Linux & Command Line Fundamentals**
+
+### What you learn:
+
+* File system navigation
+* Permissions & ownership
+* Processes & system monitoring
+* Package management (`apt`)
+* Basic Bash scripting
+
+### Daily tasks:
+
+* Use the terminal **80% of the time**
+* Replace GUI actions with commands
+* Create simple scripts
+
+### Mini-Project:
+
+### **Project 1 — Linux Navigation Challenge**
+
+Create a script that:
+
+* Creates a directory structure
+* Moves and renames files
+* Sets permissions correctly
+* Logs output to a file
+
+---
+
+## **Week 2: Networking Basics**
+
+### What you learn:
+
+* IP, MAC, routing, ports, protocols
+* `ping`, `traceroute`, `netstat`, `ss`
+* DNS resolution (`dig`, `nslookup`)
+* Wireshark basics
+
+### Mini-Project:
+
+### **Project 2 — Network Scanner (Basic)**
+
+Write a Bash script that:
+
+* Accepts a target subnet
+* Pings each host
+* Saves which hosts are alive
+
+---
+
+## **Week 3: Python Fundamentals for Cybersecurity**
+
+### What you learn:
+
+* Python syntax
+* Functions, loops, modules
+* File operations
+* Exception handling
+
+### Mini-Project:
+
+### **Project 3 — Log File Analyzer**
+
+Write a Python script that:
+
+* Takes a log file
+* Extracts IP addresses
+* Counts failed logins
+* Alerts when thresholds are exceeded
+
+---
+
+## **Week 4: Python for Networking & Automation**
+
+### What you learn:
+
+* `socket` module
+* `requests` for web interaction
+* Parsing HTML with `BeautifulSoup`
+* Simple automation
+
+### Mini-Project:
+
+### **Project 4 — Python Port Scanner**
+
+Build a port scanner that:
+
+* Scans a host for open ports
+* Uses multi-threading
+* Prints services if possible
+
+---
+
+# ⭐ Month 2 — **Pentesting, Tools, Scripting, and Vulnerability Basics**
+
+## **Week 5: Intro to Ethical Hacking & Recon**
+
+### What you learn:
+
+* OSINT basics
+* Using tools: `whois`, `theHarvester`, `Nmap`
+* Understanding recon → enumeration → exploitation
+
+### Mini-Project:
+
+### **Project 5 — Recon Automation Tool**
+
+Build a Python tool that:
+
+* Performs whois lookup
+* Resolves IPs
+* Runs Nmap
+* Saves results as JSON
+
+---
+
+## **Week 6: Web Security Fundamentals**
+
+### What you learn:
+
+* HTTP, cookies, sessions
+* Web server basics
+* SQL injection
+* XSS
+* Burp Suite basics
+
+### Mini-Project:
+
+### **Project 6 — Build a Vulnerable Website (DVWA Clone)**
+
+Using a simple framework:
+
+* Create a login page
+* Make intentional SQL injection flaws
+* Make a search bar vulnerable to XSS
+* Test it with Burp Suite
+
+---
+
+## **Week 7: Linux Security & Hardening**
+
+### What you learn:
+
+* Permissions & ACLs
+* sudoers configuration
+* Firewalls (UFW)
+* SSH hardening
+* Logging & monitoring
+* Fail2ban
+
+### Mini-Project:
+
+### **Project 7 — Harden an Ubuntu Server**
+
+Tasks:
+
+* Disable SSH password login
+* Enable UFW with rules
+* Create cron-based log monitoring
+* Use Fail2ban to auto-ban attackers
+
+Output: Write a report on your security changes.
+
+---
+
+## **Week 8: Scripting Custom Security Tools**
+
+### What you learn:
+
+* Python + Bash combinations
+* Using `Scapy` for packet manipulation
+* Malware simulation (benign)
+
+### Mini-Project:
+
+### **Project 8 — Packet Sniffer**
+
+Build a tool using **Scapy**:
+
+* Capture packets
+* Filter HTTP GET requests
+* Display source/destination IPs
+* Save captures
+
+---
+
+# ⭐ Month 3 — **Advanced Skills: Exploits, Reverse Engineering, and Final Projects**
+
+## **Week 9: Exploit Development Basics**
+
+### What you learn:
+
+* System architecture
+* Buffer overflows
+* Memory layout
+* GDB
+* Writing basic shellcode
+
+### Mini-Project:
+
+### **Project 9 — Buffer Overflow Lab**
+
+Set up a vulnerable application and:
+
+* Crash it
+* Identify offset
+* Control EIP/RIP
+* Execute benign shellcode (like printing text)
+
+---
+
+## **Week 10: Malware & Reverse Engineering Intro**
+
+### What you learn:
+
+* Static analysis
+* Understanding binary structure
+* Using tools: `strings`, `ltrace`, `strace`, `radare2`
+* Behavior monitoring
+
+### Mini-Project:
+
+### **Project 10 — Reverse a Simple Binary**
+
+Create a compiled C program and reverse it to:
+
+* Extract hardcoded password
+* Understand logic flow
+
+---
+
+## **Week 11: Defensive Security & SIEM**
+
+### What you learn:
+
+* Security monitoring
+* Syslog
+* SIEM basics (Splunk or ELK Stack)
+* Log correlation
+* Incident response basics
+
+### Mini-Project:
+
+### **Project 11 — Build a Mini-SIEM**
+
+Using ELK Stack:
+
+* Ingest logs from Ubuntu
+* Create dashboards
+* Detect brute force patterns
+
+---
+
+## **Week 12: Final Capstone Project**
+
+### Choose *one* advanced project:
+
+### **Capstone A — Build a Python Pentesting Framework**
+
+Includes:
+
+* Recon tools
+* Scanner
+* Brute force modules
+* Web testing modules
+* Reporting
+
+or
+
+### **Capstone B — Harden and Pen-Test Your Own Server**
+
+* Set up a cloud Ubuntu server
+* Harden it
+* Scan it with Nmap
+* Attempt web exploitation
+* Write a full pentest report
+
+or
+
+### **Capstone C — Write a Basic IDS (Intrusion Detection System)**
+
+Using Python + Scapy:
+
+* Capture traffic
+* Detect suspicious activity (port scans, floods)
+* Alert via email or logs
+
+---
+
+# 🔥 **If you want, I can turn this plan into:**
+
+✔ a printable PDF
+✔ a daily calendar version
+✔ a task-by-task checklist
+✔ a GitHub repository template for all projects
+
+Which one would you like?
